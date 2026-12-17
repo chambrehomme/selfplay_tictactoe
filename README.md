@@ -108,3 +108,27 @@ Ideas:
 
 1. Learning through competition: Agents generate their own training experiences and feedback.
 2. Emergent complexity: Sophisticated strategies and behaviours can arise from simple objectives.
+
+# Temporal-Difference (TD) Learning,
+
+TD learning is a fundamental reinforcement learning technique. It allows an agent to learn how good a particular
+situation is by comparing its current prediction with what actually happens next.
+
+The algorithm:
+
+1. Observe the current state
+2. Perform an action
+3. Observe the reward and next state
+4. Calculate the TD error
+5. Update the value estimate
+6. Repeat
+
+TD learning combines two ideas:
+
+- Learning from actual rewards.
+- Learning from estimates of future rewards.
+  This is called bootstrapping: the agent uses its own current estimates to improve its previous estimates.
+
+**Takeaway:** TD learning allows an agent to continuously improve its predictions based on new experiences. Combined
+with self-play, it allows competing agents to learn and improve through repeated interactions without requiring a human
+to teach them every move.
